@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-06T14:31:48 IST" name="Default suite" finished-at="2026-03-06T14:31:56 IST" duration-ms="7823">
+    <groups>
+    </groups>
+    <test started-at="2026-03-06T14:31:48 IST" name="Default test" finished-at="2026-03-06T14:31:56 IST" duration-ms="7823">
+      <class name="Tests.SearchTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:Tests.SearchTest@77c2494c]" started-at="2026-03-06T14:31:48 IST" name="beforeSuite" finished-at="2026-03-06T14:31:48 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Tests.SearchTest@77c2494c]" started-at="2026-03-06T14:31:48 IST" name="setUp" finished-at="2026-03-06T14:31:50 IST" duration-ms="1543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="waitstat()[pri:0, instance:Tests.SearchTest@77c2494c]" started-at="2026-03-06T14:31:50 IST" name="waitstat" finished-at="2026-03-06T14:31:56 IST" duration-ms="6093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- waitstat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Tests.SearchTest@77c2494c]" started-at="2026-03-06T14:31:56 IST" name="tearDown" finished-at="2026-03-06T14:31:56 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:Tests.SearchTest@77c2494c]" started-at="2026-03-06T14:31:56 IST" name="afterSuite" finished-at="2026-03-06T14:31:56 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- Tests.SearchTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
